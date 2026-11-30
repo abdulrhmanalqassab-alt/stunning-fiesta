@@ -1,0 +1,33 @@
+name: Beter Icon
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  icon:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Neuestes Xcode wählen
+        run: |
+          X=$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1)
+          sudo xcode-select -s "$X"
+          xcodebuild -version
+      - name: Assets.car bauen
+        run: |
+          set -e
+          mkdir -p Assets.xcassets/AppIcon.appiconset out
+          cp AppIcon.png Assets.xcassets/AppIcon.appiconset/AppIcon.png
+          echo '{"info":{"author":"xcode","version":1}}' > Assets.xcassets/Contents.json
+          echo '{"images":[{"filename":"AppIcon.png","idiom":"universal","platform":"ios","size":"1024x1024"}],"info":{"author":"xcode","version":1}}' > Assets.xcassets/AppIcon.appiconset/Contents.json
+          xcrun actool Assets.xcassets --compile out \
+            --platform iphoneos --minimum-deployment-target 17.0 \
+            --app-icon AppIcon --target-device iphone \
+            --output-partial-info-plist out/partial.plist \
+            --output-format human-readable-text
+          xcodebuild -version > out/xcode.txt
+          ls -la out
+          test -s out/Assets.car
+      - uses: actions/upload-artifact@v4
+        with:
+          name: beter-icon
+          path: out/
