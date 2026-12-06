@@ -2,7 +2,7 @@
 
 Du hast eine Frage, einen Fehler gefunden oder eine Idee für Beter?
 
-📧 Schreib mir: **abdulrhmanalqassab@gmail.com**
+📧 Schreib mir: **beter.app.hilfe@gmail.com**
 
 ## Häufige Fragen
 
