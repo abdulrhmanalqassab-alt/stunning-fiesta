@@ -9,7 +9,7 @@ Stand: 30. November 2026
 ## Verantwortlich
 
 Abderrahman Alqassab
-E-Mail: abdulrhmanalqassab@gmail.com
+E-Mail: beter.app.hilfe@gmail.com
 
 ## Welche Daten die App auf deinem iPhone nutzt
 
