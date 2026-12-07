@@ -6,7 +6,7 @@ Nur wenn du die Funktion Freunde nutzt und ein Profil erstellst, werden die unte
 Die Funktionen In der Nähe und Bekannt für fragen Apple Karten bzw. Wikidata, nur wenn du sie öffnest.
 Verantwortlich
 Abderrahman Alqassab
-E-Mail: DEINE-NEUE-EMAIL@gmail.com
+E-Mail: beter.app.hilfe@gmail.com
 Welche Daten die App auf deinem iPhone nutzt
 Standort
 Wenn du es erlaubst, nutzt die App deinen Standort,
